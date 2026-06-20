@@ -1,6 +1,7 @@
 ## meow
 
-read please https://rentry.co/syrupbaseone
+please mcyt int!!! i love mcyt!!! ships are highlyyyy encouraged i love interactions between shipped characters :3 (clownzy :D)
+read please https://rentry.co/syrupbaseone -- my carrd is lwk super outdated so...
 ALSO COMMENT PLEASE :3 https://syrizzup.atabook.org/
 
 <!--
