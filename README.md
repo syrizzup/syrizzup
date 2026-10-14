@@ -1,7 +1,7 @@
 ## meow
 
-please mcyt int!!! i love mcyt!!! ships are highlyyyy encouraged i love interactions between shipped characters :3 (clownzy :D)
-i like dabihawks and dni endeavour apologisers ok.
+please mcyt int!!! i love mcyt!!! ships are highlyyyy encouraged i love interactions between shipped characters :3 
+surface tension and soul smp fans int!!!!!!
 read please https://rentry.co/syrupbaseone -- my carrd is lwk super outdated so dont read that LOL...
 ALSO COMMENT PLEASE :3 https://syrizzup.atabook.org/
 
