@@ -5,6 +5,8 @@ surface tension and soul smp fans int!!!!!!
 read please https://rentry.co/syrupbaseone -- my carrd is lwk super outdated so dont read that LOL...
 ALSO COMMENT PLEASE :3 https://syrizzup.atabook.org/
 
+
+COLOUR MY TREE!!!! https://colormytree.me/2026/01JE3MT76PGBCCWJCBQPSCEPCT
 <!--
 **syrizzup/syrizzup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
