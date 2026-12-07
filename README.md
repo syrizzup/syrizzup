@@ -1,19 +1,49 @@
-revamppppppppp ongoing!!!!!!
-ALSO COMMENT PLEASE :3 https://syrizzup.atabook.org/
 
 
-COLOUR MY TREE!!!! https://colormytree.me/2026/01JE3MT76PGBCCWJCBQPSCEPCT
-<!--
-**syrizzup/syrizzup** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+────────────────────────────────────────────────────────────────────────────────────
+</p>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<img width="736" height="414" alt="grayscale-image" src="https://github.com/user-attachments/assets/b47d8103-03c7-43b7-ad90-e50a641a8998" />
+</p>
+
+<p align="center">
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+</p>
+
+
+<p align="center">
+syrup // yuning
+</p>
+<p align="center">
+───────────────────
+</p>
+
+<div align="center">
+  
+[strawpage](https://syrizzup.straw.page) . [新book](https://syrizzup.atabook.org/) . [prns page](https://en.pronouns.page/@syrizzup) . [deco my tree](https://colormytree.me/2026/01JE3MT76PGBCCWJCBQPSCEPCT)
+
+</div>
+
+
+<p align="center">
+───────────────────
+</p>
+
+<p align="center">
+feel free to c+h! read my strawpage and prns page for more info before interacting tho <3
+</p>
+
+<p align="center">
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+</p>
+
+<p align="center">
+<img width="736" height="414" alt="grayscale-image (1)" src="https://github.com/user-attachments/assets/d0264821-6cf9-456a-9e58-b4278317bcc6" />
+</p>
+
+<p align="center">
+────────────────────────────────────────────────────────────────────────────────────
+</p>
