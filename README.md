@@ -4,6 +4,20 @@
 ────────────────────────────────────────────────────────────────────────────────────
 </p>
 
+<p align="center">
+⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+</p>
+
+
+<div align="center">
+  
+![](https://komarev.com/ghpvc/?username=syrizzup&label=readers&color=516885&style=flat-square)
+
+</div>
+
+<p align="center">
+‎ . ݁⋆ ۶ৎ ݁˖ . ݁
+</p>
 
 <p align="center">
 <img width="736" height="414" alt="grayscale-image" src="https://github.com/user-attachments/assets/b47d8103-03c7-43b7-ad90-e50a641a8998" />
@@ -37,11 +51,15 @@ feel free to c+h! read my strawpage and prns page for more info before interacti
 </p>
 
 <p align="center">
-⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
+‎ . ݁⋆ ۶ৎ ݁˖ . ݁
 </p>
 
 <p align="center">
 <img width="736" height="414" alt="grayscale-image (1)" src="https://github.com/user-attachments/assets/d0264821-6cf9-456a-9e58-b4278317bcc6" />
+</p>
+
+<p align="center">
+‎⊹₊˚‧︵‿₊⊱·✶·⊰₊‿︵‧˚₊⊹
 </p>
 
 <p align="center">
