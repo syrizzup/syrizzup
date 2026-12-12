@@ -49,6 +49,9 @@ syrup // yuning
 <p align="center">
 feel free to c+h! read my strawpage and prns page for more info before interacting tho <3
 </p>
+<p align="center">
+i am very ship comfy i love ships awwwwwww
+</p>
 
 <p align="center">
 ‎ . ݁⋆ ۶ৎ ݁˖ . ݁
