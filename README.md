@@ -50,7 +50,7 @@ syrup // yuning
 feel free to c+h! read my strawpage and prns page for more info before interacting tho <3
 </p>
 <p align="center">
-i am very ship comfy i love ships awwwwwww
+i am very ship comfy i love ships awwwwwww anyone wanna match github pfps like phaidei or tartali or rexgin oor actually anything idgaf hmu in pt or dms ig uess.
 </p>
 
 <p align="center">
